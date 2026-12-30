@@ -1,5 +1,13 @@
 const experiences = [
     {
+        period: "September 2026 - Present",
+        role: "SAP iXp Intern - Concur Travel AI Software Developer",
+        company: "SAP",
+        description: "Contributed to the development of agentic AI systems for travel booking at SAP Concur, working across recommendation systems, Model Context Protocol (MCP) servers, and AI agent evaluation infrastructure. Exposed booking-agent capabilities through MCP tools for a Google-facing proof of concept and extended an internal evaluation framework to assess MCP server performance through multiple harnesses. Presented the evaluation workflow to Google representatives, SAP executives, and cross-functional teams across Concur. Also developed payment-method recommendation signals, historical data backfills, and automated evaluation reporting to support personalization, reliability, and observability across AI-powered travel booking experiences.",
+        technologies: ["Go", "Docker", "Docker Compose", "AWS", "Kibana", "Kubernetes"],
+        current: true,
+    },
+    {
         period: "September 2025 - December 2025",
         role: "Full-stack Engineer Co-op",
         company: "Ontraccr Technologies",

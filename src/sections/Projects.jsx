@@ -8,8 +8,17 @@ import pathableImg from "@/assets/projects/pathable.png"
 import insightImg from "@/assets/projects/insightubc.png"
 import moodifyImg from "@/assets/projects/moodify.png"
 import studyspotImg from "@/assets/projects/studyspot.png"
+import kitchenBooksImg from "@/assets/projects/kitchenbooks.png"
 
 const projects = [
+    {
+      title: "Kitchen Books",
+      description:
+        "Kitchen Books is a full-stack restaurant management application designed to streamline day-to-day restaurant operations, including inventory tracking, supplier management, and purchase and production workflows. It provides role-based authentication, centralized ingredient management, and inventory transaction tracking to help restaurant teams maintain accurate stock levels and improve operational efficiency.",
+      image: kitchenBooksImg,
+      tags: ["TypeScript", "React", "Node.js", "Express.js", "Prisma ORM", "SQLite", "Material UI", "Vite", "JWT", "React Router", "i18next"],
+      github: "https://github.com/woojavie/Kitchen-Books"
+    },
     {
       title: "InsightUBC",
       description:
